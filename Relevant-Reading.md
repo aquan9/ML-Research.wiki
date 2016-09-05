@@ -3,11 +3,11 @@ The following are the current resources I will be going through over the course 
 
 
 ##Tutorials:
-http://www.kdnuggets.com/2015/11/seven-steps-machine-learning-python.html - Broad Guide to learning Machine Learning
-https://docs.continuum.io/anaconda/install -Install guide for Anaconda
-https://www.coursera.org/learn/machine-learning - Online tutorial for Machine Learning
-http://www.cs.cmu.edu/~ninamf/courses/601sp15/lectures.shtml - Gruaduate level CMU course on Machine learning.
-http://scikit-learn.org/stable/tutorial/index.html - Tutorial on how to use python's scikit
+http://www.kdnuggets.com/2015/11/seven-steps-machine-learning-python.html
+https://docs.continuum.io/anaconda/install
+https://www.coursera.org/learn/machine-learning
+http://www.cs.cmu.edu/~ninamf/courses/601sp15/lectures.shtml
+http://scikit-learn.org/stable/tutorial/index.html
 
 
 
